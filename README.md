@@ -1,76 +1,25 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=200&section=header&text=Priyansu%20Chowdhury&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Next.js%20%C2%B7%20TypeScript%20%C2%B7%20Postgres&descAlignY=58&descSize=18" />
+# Hi, I'm Priyansu
 
-<p align="center">
-<a href="https://priyansu-portfolio.vercel.app" target="_blank"><img src="https://readme-typing-svg.demolab.com/?lines=Building+realtime+web+apps+end-to-end;Next.js+%7C+TypeScript+%7C+PostgreSQL+%7C+MongoDB;Currently%3A+Full-Stack+Developer+%40+Runtime+Solutions;Open+to+new+opportunities+%F0%9F%91%80&font=Fira%20Code&center=true&width=600&height=40&duration=3000&pause=1000&color=6366F1&vCenter=true&size=20" alt="Typing SVG" /></a>
-</p>
+I'm a full-stack engineer in Kolkata, and I like the backend side most. At Runtime Solutions I build software that car dealers, flour mills and builders use every day, mostly with Java, Spring Boot and Next.js.
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=Pr1yansu&label=Profile%20views&color=6366f1&style=flat" alt="Pr1yansu" />
-<img src="https://img.shields.io/github/followers/Pr1yansu?label=Followers&style=flat&color=6366f1" alt="followers" />
-</p>
+[Portfolio](https://priyansuchowdhury.vercel.app/home) · [LinkedIn](https://linkedin.com/in/priyansu-chowdhury) · [Email](mailto:priyansuchowdhury57@gmail.com)
 
-- 🔭 Currently a **Full-Stack Developer at Runtime Solutions**
-- 💻 Recent builds: a Web3 job marketplace with wallet login via Wagmi + Web3Modal (**JobPort**), a personal finance manager (**Finova**), and a MERN travel/booking platform (**SAFARSATHI**)
-- 🌱 Exploring Next.js App Router, Drizzle ORM, Convex, and payment integrations (Razorpay)
-- 🌐 Portfolio: [priyansu-portfolio.vercel.app](https://priyansu-portfolio.vercel.app) &nbsp;·&nbsp; deployed via Docker + GitHub Actions CI/CD
-- 📫 Reach me: **priyansuchowdhury57@gmail.com**
+### At work
 
-<p align="center">
-<a href="https://linkedin.com/in/priyansu-chowdhury" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/Pr1yansu" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="mailto:priyansuchowdhury57@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://priyansu-portfolio.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-</p>
+- **[Vahn360](https://github.com/Pr1yansu/vahn360)**: runs used-car dealerships, from stock and leads to billing. I'm its main backend engineer.
+- **[Mill Mitra](https://github.com/Pr1yansu/mill-mitra)**: ERP for flour mills, with a [connector](https://github.com/Pr1yansu/mill-mitra-tally) that enters vouchers in Tally.
+- **[Quack](https://github.com/Pr1yansu/quack)**: finds restaurants and pubs nearby.
+- **[Xanadu](https://github.com/Pr1yansu/xanadu)**: website for a real-estate developer, full of scroll animation.
 
-<h3 align="center">🛠️ Tech Stack</h3>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,nodejs,express,java,python,postgres,mongodb,prisma,docker,git,vercel,figma&perline=9" />
-</p>
+Also [Param ERP](https://github.com/Pr1yansu/param-erp), [Param DMS](https://github.com/Pr1yansu/param-dms), [Green Agro](https://github.com/Pr1yansu/green-agro) and [Amplify Chicago](https://github.com/Pr1yansu/amplify-chicago). The code belongs to the clients, so these pages explain what I built.
 
-<h3 align="center">📌 Featured Projects</h3>
+### On my own
 
-<table align="center">
-<tr>
-<td width="50%">
+- **[Sendora](https://github.com/Pr1yansu/sendora)**: free WhatsApp panel for small shops. Next.js, NestJS, BullMQ.
+- **[ApplyPilot](https://github.com/Pr1yansu/applypilot)**: keeps job applications in one place and fills in the forms. [Try the demo](https://pr1yansu.github.io/applypilot/?demo=1).
+- **[JobPort](https://github.com/Pr1yansu/JobPort)**: job marketplace with wallet sign-in. [Open it](https://job-port-mocha.vercel.app).
+- **[Finova](https://github.com/Pr1yansu/Finova)**: personal finance manager. [Open it](https://finova-hazel.vercel.app).
 
-**[🧭 JobPort](https://job-port-mocha.vercel.app/)**
-Web3 job marketplace — Next.js 14, Drizzle ORM on Neon Postgres, Wagmi + Web3Modal wallet login, recruiter flows, payments, Convex-backed resume builder.
-`Next.js` `Drizzle` `Postgres` `Web3`
+### What I use
 
-</td>
-<td width="50%">
-
-**[💰 Finova](https://finova-hazel.vercel.app/)**
-Personal finance manager — Next.js, Prisma, MongoDB. Track accounts, categories, and transactions.
-`Next.js` `Prisma` `MongoDB`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**[🧳 SAFARSATHI](https://safarsathi.vercel.app/)**
-MERN travel & stay booking platform — OAuth, reservations, Razorpay payments, admin verification workflow.
-`React` `Node.js` `MongoDB` `Razorpay`
-
-</td>
-<td width="50%">
-
-**[🌐 Portfolio](https://priyansuchowdhury.vercel.app/)**
-Personal site with a full CI/CD pipeline — GitHub Actions build/lint/test → Docker image → security scan → Vercel deploy.
-`TypeScript` `Docker` `GitHub Actions`
-
-</td>
-</tr>
-</table>
-
-<h3 align="center">📊 GitHub Stats</h3>
-<p align="center">
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=Pr1yansu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pr1yansu&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Pr1yansu&theme=tokyonight&hide_border=true" />
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:0f172a&height=120&section=footer" />
+Java, Spring Boot, Node.js, NestJS · Next.js, React, TypeScript · PostgreSQL, MySQL, Redis, RabbitMQ · Docker, GitHub Actions, Nginx, Azure
