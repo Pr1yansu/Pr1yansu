@@ -2,7 +2,7 @@
 
 I'm a full-stack engineer in Kolkata, and I like the backend side most. At Runtime Solutions I build software that car dealers, flour mills and builders use every day, mostly with Java, Spring Boot and Next.js.
 
-[Portfolio](https://priyansuchowdhury.vercel.app/home) · [LinkedIn](https://linkedin.com/in/priyansu-chowdhury) · [Email](mailto:priyansuchowdhury57@gmail.com)
+[Portfolio](https://priyansuchowdhury.vercel.app) · [LinkedIn](https://linkedin.com/in/priyansu-chowdhury) · [Email](mailto:priyansuchowdhury57@gmail.com)
 
 ### At work
 
@@ -15,6 +15,7 @@ Also [Param ERP](https://github.com/Pr1yansu/param-erp), [Param DMS](https://git
 
 ### On my own
 
+- **[Beatbook](https://github.com/Pr1yansu/beatbook)**: field sales CRM that keeps working without signal. Spring Boot, Next.js, Flutter. A test sends it 10,000 orders over a bad network and none get lost or doubled.
 - **[Sendora](https://github.com/Pr1yansu/sendora)**: free WhatsApp panel for small shops. Next.js, NestJS, BullMQ.
 - **[ApplyPilot](https://github.com/Pr1yansu/applypilot)**: keeps job applications in one place and fills in the forms. [Try the demo](https://pr1yansu.github.io/applypilot/?demo=1).
 - **[JobPort](https://github.com/Pr1yansu/JobPort)**: job marketplace with wallet sign-in. [Open it](https://job-port-mocha.vercel.app).
