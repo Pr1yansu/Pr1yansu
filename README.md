@@ -18,7 +18,7 @@ Also [Param ERP](https://github.com/Pr1yansu/param-erp), [Param DMS](https://git
 - **[Beatbook](https://github.com/Pr1yansu/beatbook)**: field sales CRM that keeps working without signal. Spring Boot, Next.js, Flutter. A test sends it 10,000 orders over a bad network and none get lost or doubled.
 - **[Sendora](https://github.com/Pr1yansu/sendora)**: free WhatsApp panel for small shops. Next.js, NestJS, BullMQ.
 - **[ApplyPilot](https://github.com/Pr1yansu/applypilot)**: keeps job applications in one place and fills in the forms. [Try the demo](https://pr1yansu.github.io/applypilot/?demo=1).
-- **[JobPort](https://github.com/Pr1yansu/JobPort)**: job marketplace with wallet sign-in. [Open it](https://job-port-mocha.vercel.app).
+- **[JobPort](https://github.com/Pr1yansu/JobPort)**: job board where every job shows its pay and the day it closes. [Open it](https://job-port-mocha.vercel.app).
 - **[Finova](https://github.com/Pr1yansu/Finova)**: personal finance manager. [Open it](https://finova-hazel.vercel.app).
 
 ### What I use
